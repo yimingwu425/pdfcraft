@@ -83,6 +83,7 @@ pub(crate) fn reading(points: &[Point], scale: &Scale) -> Result<Reading> {
         angle: value,
         length: 0.0,
         area: 0.0,
+        circle: None,
     })
 }
 
